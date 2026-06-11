@@ -2,7 +2,7 @@
 
 local KEY = "+1SpeedKeyboard-QA132F8C85F943E0"
 local LINK_GETKEY = "https://link4m.org/P0pLWb6"
-local SCRIPT_LINK = "https://your-main-script.lua"
+local SCRIPT_LINK = "https://raw.githubusercontent.com/letuandathp1-create/Roblox-loader/refs/heads/main/Loader%20.lua"
 
 -- Anti spam
 local clicked = false
